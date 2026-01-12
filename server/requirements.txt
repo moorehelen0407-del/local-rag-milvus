@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pymilvus
+ollama
+langchain
+langchain-community
+python-multipart
+pydantic
